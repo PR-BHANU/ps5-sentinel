@@ -1,0 +1,22 @@
+stores:
+  amazon: true
+  flipkart: true
+  croma: true
+  reliance: true
+  vijaysales: true
+  sony: true
+  gamestheshop: true
+  blinkit: true
+  zepto: true
+  instamart: true
+
+pincodes:
+  - "560064"
+  - "500081"
+  - "500033"
+
+models:
+  - "Disc"
+  - "Digital"
+  - "Slim"
+  - "Pro"
