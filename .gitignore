@@ -1,1 +1,24 @@
+# Virtual environment
+.venv/
+
+# macOS
+.DS_Store
+
+# Secrets
 .env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database
+*.db
+
+# Playwright
+playwright-report/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
